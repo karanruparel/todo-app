@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Todo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <h1 class="title">My Tasks</h1>
+      <p class="subtitle" id="subtitle">0 tasks remaining</p>
+    </header>
+
+    <form class="input-row" id="add-form">
+      <input
+        type="text"
+        id="new-todo"
+        class="input"
+        placeholder="Add a new task…"
+        autocomplete="off"
+        maxlength="200"
+      />
+      <button type="submit" class="btn-add" aria-label="Add task">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/>
+        </svg>
+      </button>
+    </form>
+
+    <div class="filters">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="active">Active</button>
+      <button class="filter-btn" data-filter="completed">Completed</button>
+    </div>
+
+    <ul class="todo-list" id="todo-list">
+      <!-- todos injected here -->
+    </ul>
+
+    <div class="footer" id="footer">
+      <span id="footer-count"></span>
+      <button class="clear-btn" id="clear-completed">Clear completed</button>
+    </div>
+
+    <div class="empty-state" id="empty-state">
+      <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V5a2 2 0 012-2h11"/>
+      </svg>
+      <p>Nothing here yet.<br/>Add a task above to get started.</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
